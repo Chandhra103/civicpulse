@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicPulse AI - Hackathon Presentation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: linear-gradient(135deg, #EAF4F4 0%, #E0ECEC 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        /* Geometric background elements */
+        .circle-1 {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 8px solid #D4FF1E;
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            opacity: 0.3;
+        }
+        
+        .circle-2 {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 8px solid #311B5E;
+            border-radius: 50%;
+            bottom: -80px;
+            right: 150px;
+            opacity: 0.2;
+        }
+        
+        .circle-3 {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: #D4FF1E;
+            border-radius: 50%;
+            top: 50%;
+            right: 80px;
+            opacity: 0.15;
+        }
+        
+        /* Main content */
+        .content {
+            position: relative;
+            z-index: 10;
+            padding-left: 80px;
+            max-width: 600px;
+        }
+        
+        .badge {
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            background: #D4FF1E;
+            color: #311B5E;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #311B5E;
+            z-index: 20;
+        }
+        
+        .logo-google {
+            position: absolute;
+            top: 40px;
+            left: 80px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+            z-index: 20;
+        }
+        
+        .logo-google span {
+            color: #D4FF1E;
+        }
+        
+        .title {
+            font-size: 64px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -2%;
+            line-height: 1.1;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        
+        .subtitle {
+            font-size: 32px;
+            font-weight: 500;
+            color: #D4FF1E;
+            margin-bottom: 40px;
+            letter-spacing: -1%;
+        }
+        
+        .divider {
+            width: 80px;
+            height: 8px;
+            background: #D4FF1E;
+            margin-bottom: 40px;
+            border-radius: 4px;
+        }
+        
+        .details-section {
+            background: rgba(255, 255, 255, 0.6);
+            border: 8px solid #311B5E;
+            padding: 24px;
+            margin-bottom: 24px;
+            border-radius: 8px;
+        }
+        
+        .detail-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #311B5E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+        
+        .detail-value {
+            font-size: 16px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 160%;
+        }
+        
+        .problem-statement {
+            background: rgba(212, 255, 30, 0.1);
+            border: 8px solid #D4FF1E;
+            padding: 24px;
+            border-radius: 8px;
+        }
+        
+        .problem-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #311B5E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .problem-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 160%;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="logo-google">Google <span>Cloud</span></div>
+        <div class="badge">APAC Edition</div>
+        
+        <div class="circle-1"></div>
+        <div class="circle-2"></div>
+        <div class="circle-3"></div>
+        
+        <div class="content">
+            <div class="title">CivicPulse AI</div>
+            <div class="subtitle">Decision Intelligence Platform</div>
+            <div class="divider"></div>
+            
+            <div class="details-section">
+                <div class="detail-label">Participant Name</div>
+                <div class="detail-value">CivicPulse AI Team</div>
+            </div>
+            
+            <div class="problem-statement">
+                <div class="problem-label">Problem Statement</div>
+                <div class="problem-text">Build an AI-powered Decision Intelligence Platform that leverages data, AI models, and intelligent automation to help cities and communities analyze information, generate insights, predict outcomes, and make better decisions that improve everyday life and community well-being.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

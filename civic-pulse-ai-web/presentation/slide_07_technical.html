@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Implementation & Innovation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #EAF4F4;
+            color: #311B5E;
+            font-family: 'Space Grotesk', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Overlapping circular visual devices */
+        .circle-bg {
+            position: absolute;
+            border: 2px solid #D4FF1E;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .c1 { width: 400px; height: 400px; top: -100px; right: -100px; }
+        .c2 { width: 300px; height: 300px; bottom: -50px; left: -50px; }
+
+        .header-area {
+            position: relative;
+            z-index: 10;
+            padding-top: 60px;
+            padding-left: 80px;
+            padding-right: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            max-width: 800px;
+        }
+
+        .branding {
+            font-weight: 700;
+            font-size: 18px;
+            color: #311B5E;
+        }
+
+        .main-content {
+            position: relative;
+            z-index: 10;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .tech-box {
+            border: 8px solid #311B5E;
+            background: white;
+            padding-top: 30px;
+            padding-left: 24px;
+            padding-right: 24px;
+            min-height: 320px;
+        }
+
+        .tech-box.accent {
+            border-color: #D4FF1E;
+        }
+
+        .box-header {
+            font-weight: 700;
+            font-size: 24px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pill-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .pill {
+            background: #EAF4F4;
+            border: 2px solid #311B5E;
+            border-radius: 50px;
+            padding-top: 8px;
+            padding-left: 16px;
+            padding-right: 16px;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .infra-section {
+            position: relative;
+            z-index: 10;
+            padding-top: 30px;
+            padding-left: 80px;
+            padding-right: 80px;
+        }
+
+        .infra-bar {
+            background: #311B5E;
+            color: #D4FF1E;
+            padding-top: 20px;
+            padding-left: 30px;
+            padding-right: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 12px;
+        }
+
+        .infra-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .infra-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: 700;
+            opacity: 0.8;
+        }
+
+        .infra-value {
+            font-size: 18px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-bg c1"></div>
+        <div class="circle-bg c2"></div>
+
+        <div class="header-area">
+            <h1 class="slide-title">Technical Implementation & Innovation</h1>
+            <div class="branding">Google Cloud | Gen AI Academy</div>
+        </div>
+
+        <div class="main-content">
+            <!-- Frontend -->
+            <div class="tech-box">
+                <div class="box-header">
+                    <i class="fas fa-code"></i> Frontend
+                </div>
+                <div class="pill-container">
+                    <div class="pill">React 19 + TypeScript</div>
+                    <div class="pill">Tailwind CSS 4 (OKLCH)</div>
+                    <div class="pill">Recharts Data Viz</div>
+                    <div class="pill">Framer Motion UI</div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="tech-box accent">
+                <div class="box-header">
+                    <i class="fas fa-server"></i> Backend
+                </div>
+                <div class="pill-container">
+                    <div class="pill">Express.js + tRPC</div>
+                    <div class="pill">Drizzle ORM</div>
+                    <div class="pill">MySQL / TiDB</div>
+                    <div class="pill">Manus API Integration</div>
+                </div>
+            </div>
+
+            <!-- AI / ML -->
+            <div class="tech-box">
+                <div class="box-header">
+                    <i class="fas fa-brain"></i> AI & ML
+                </div>
+                <div class="pill-container">
+                    <div class="pill">Vertex AI Predictions</div>
+                    <div class="pill">Gemini LLM (RAG)</div>
+                    <div class="pill">Real-time Anomaly Detection</div>
+                    <div class="pill">Pattern Recognition</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="infra-section">
+            <div class="infra-bar">
+                <div class="infra-item">
+                    <span class="infra-label">Deployment</span>
+                    <span class="infra-value">Cloud Run (Serverless)</span>
+                </div>
+                <div class="infra-item">
+                    <span class="infra-label">Storage</span>
+                    <span class="infra-value">S3 / Cloud Storage</span>
+                </div>
+                <div class="infra-item">
+                    <span class="infra-label">Scalability</span>
+                    <span class="infra-value">Autoscale min-instances=0</span>
+                </div>
+                <div class="infra-item">
+                    <span class="infra-label">Security</span>
+                    <span class="infra-value">Manus OAuth 2.0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

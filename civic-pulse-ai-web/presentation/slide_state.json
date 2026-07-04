@@ -1,0 +1,133 @@
+{
+  "project_info": {
+    "title": "Participant Details",
+    "created": 1783091803.394,
+    "last_updated": 1783092045.645,
+    "total_slides": 11
+  },
+  "slides": [
+    {
+      "id": "slide_01_title",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_02_idea",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_03_solution",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_04_opportunities",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_05_features",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_06_usecases",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_07_technical",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "slide_08_responsible",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "slide_09_market",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "slide_10_roadmap",
+      "state": "edited",
+      "pageNum": 10
+    },
+    {
+      "id": "slide_11_closing",
+      "state": "edited",
+      "pageNum": 11
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_01_title",
+      "title": "Participant Details",
+      "summary": "Title slide with participant name, problem statement, and CivicPulse AI branding. Features Gen AI Academy APAC styling with geometric design elements.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_02_idea",
+      "title": "Brief About the Idea",
+      "summary": "Overview of the problem: cities generate massive data but lack tools to convert it into insights. Solution: CivicPulse AI platform combining real-time analytics, conversational AI, and predictive forecasting.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_03_solution",
+      "title": "Solution Approach & Architecture",
+      "summary": "Explains how we approached the problem using Google Cloud technologies. Details the core architecture: data ingestion, processing, intelligence, and presentation layers. Highlights Vertex AI, Gemini LLM, BigQuery, and Cloud Run.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_04_opportunities",
+      "title": "Opportunities & Differentiation",
+      "summary": "Differentiates CivicPulse AI from existing solutions. USP: 'Ask Questions in Plain English, Get Instant Insights'. Highlights 8 domains, live anomaly detection, AI recommendations, and mobile-first design.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_05_features",
+      "title": "List of Features Offered",
+      "summary": "Comprehensive list of 10 key features: real-time KPI dashboard, conversational analytics, predictive forecasting, domain-specific pages, interactive visualizations, role-based access, workflow automation, external data integration, data tables, and chat history.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_06_usecases",
+      "title": "Use Cases & Real-World Impact",
+      "summary": "Demonstrates real-world applications across 5 domains: urban mobility (15-20% commute reduction), public safety (25% faster response), healthcare (40% outcome improvement), environment (35% air quality improvement), energy (20% consumption reduction).",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_07_technical",
+      "title": "Technical Implementation & Innovation",
+      "summary": "Details the tech stack: React 19, TypeScript, Tailwind CSS, Recharts frontend; Express.js, tRPC, Drizzle ORM backend; Vertex AI, Gemini LLM, real-time anomaly detection; Cloud Run serverless deployment.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_08_responsible",
+      "title": "Responsible AI & Explainability",
+      "summary": "Emphasizes trustworthy AI principles: transparency with confidence scores, explainability with data sources, fairness through role-based access, accountability via audit trails, privacy through encryption.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_09_market",
+      "title": "Market Opportunity & Scalability",
+      "summary": "Addresses market opportunity: $500B+ smart city market, $50B+ decision intelligence software market. Scalability: 100+ cities, millions of data points, thousands of concurrent users. Revenue model: freemium + premium tiers.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_10_roadmap",
+      "title": "Next Steps & Roadmap",
+      "summary": "4-phase roadmap: Phase 1 (Complete) MVP with 8 domains; Phase 2 (Q3 2026) Real city integration; Phase 3 (Q4 2026) Enterprise features; Phase 4 (2027) Global expansion.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "slide_11_closing",
+      "title": "Thank You & Call to Action",
+      "summary": "Closing slide with key takeaways, vision statement 'Empowering every city stakeholder to make better decisions through AI-powered intelligence', and call to action for demo and contact information.",
+      "image_plan": "Use a suitable image if needed"
+    }
+  ]
+}

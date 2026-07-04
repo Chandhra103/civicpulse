@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsible AI & Explainability</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #EAF4F4;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .logo-google {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+        }
+        
+        .logo-google span {
+            color: #D4FF1E;
+        }
+        
+        .badge {
+            background: #D4FF1E;
+            color: #311B5E;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #311B5E;
+        }
+        
+        .content {
+            flex: 1;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 900;
+            color: #311B5E;
+            letter-spacing: -2%;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .pillar {
+            border: 8px solid #311B5E;
+            background: white;
+            padding-top: 32px;
+            padding-left: 32px;
+            padding-right: 32px;
+            min-height: 400px;
+        }
+        
+        .pillar.accent {
+            border-color: #D4FF1E;
+            background: rgba(212, 255, 30, 0.05);
+        }
+        
+        .pillar-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #311B5E;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .list-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .pill-bullet {
+            width: 40px;
+            height: 20px;
+            background: #D4FF1E;
+            border: 2px solid #311B5E;
+            border-radius: 10px;
+            margin-right: 16px;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+        
+        .item-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 160%;
+        }
+        
+        .item-text strong {
+            font-weight: 700;
+        }
+        
+        /* Decorative Elements */
+        .circle-decoration {
+            position: absolute;
+            border-radius: 50%;
+            border: 8px solid #D4FF1E;
+            opacity: 0.2;
+            z-index: 1;
+        }
+        
+        .circle-1 {
+            width: 300px;
+            height: 300px;
+            top: -100px;
+            right: -50px;
+        }
+        
+        .circle-2 {
+            width: 200px;
+            height: 200px;
+            bottom: -50px;
+            left: -50px;
+            border-color: #311B5E;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-decoration circle-1"></div>
+        <div class="circle-decoration circle-2"></div>
+        
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">Gen AI Academy</div>
+        </div>
+        
+        <div class="content">
+            <h1 class="title">Responsible AI & Explainability</h1>
+            
+            <div class="grid">
+                <!-- Pillar 1: Principles -->
+                <div class="pillar">
+                    <h2 class="pillar-title">Trustworthy AI Principles</h2>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet"></div>
+                        <div class="item-text"><strong>Transparency:</strong> All LLM outputs include confidence scores and reasoning steps.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet"></div>
+                        <div class="item-text"><strong>Explainability:</strong> Anomaly detection clearly highlights data sources and logic.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet"></div>
+                        <div class="item-text"><strong>Fairness:</strong> Role-based access ensures equitable and secure data distribution.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet"></div>
+                        <div class="item-text"><strong>Accountability:</strong> Comprehensive audit trails for all AI-generated recommendations.</div>
+                    </div>
+                </div>
+                
+                <!-- Pillar 2: Implementation -->
+                <div class="pillar accent">
+                    <h2 class="pillar-title">Responsible Implementation</h2>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet" style="background: #311B5E; border-color: #D4FF1E;"></div>
+                        <div class="item-text"><strong>Confidence Intervals:</strong> Statistical ranges provided for all predictive forecasts.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet" style="background: #311B5E; border-color: #D4FF1E;"></div>
+                        <div class="item-text"><strong>Bias Detection:</strong> Automated checks for demographic or geographic skew in outputs.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet" style="background: #311B5E; border-color: #D4FF1E;"></div>
+                        <div class="item-text"><strong>Model Audits:</strong> Regular validation against ground-truth community data.</div>
+                    </div>
+                    
+                    <div class="list-item">
+                        <div class="pill-bullet" style="background: #311B5E; border-color: #D4FF1E;"></div>
+                        <div class="item-text"><strong>Privacy First:</strong> End-to-end encryption for all citizen feedback and sensitive data.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

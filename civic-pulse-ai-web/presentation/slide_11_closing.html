@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You & Call to Action</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px; /* keep as required */
+            background: #EAF4F4;
+            color: #311B5E;
+            font-family: 'Space Grotesk', sans-serif;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .circle-bg { position: absolute; border: 8px solid #D4FF1E; border-radius: 50%; opacity: 0.2; z-index: 1; }
+        .c1 { width: 500px; height: 500px; top: -250px; left: -100px; }
+        .c2 { width: 400px; height: 400px; bottom: -200px; right: -100px; }
+        .header { position: relative; z-index: 10; padding-top: 60px; padding-left: 80px; padding-right: 80px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-google { font-weight: 700; font-size: 18px; }
+        .logo-google span { color: #D4FF1E; }
+        .badge { background: #D4FF1E; border: 2px solid #311B5E; border-radius: 40px; padding-top: 8px; padding-left: 20px; padding-right: 20px; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+        .main-content { position: relative; z-index: 10; padding-top: 40px; padding-left: 80px; padding-right: 80px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; }
+        .title { grid-column: span 2; font-weight: 900; font-size: 48px; letter-spacing: -0.02em; text-transform: uppercase; margin-bottom: 12px; }
+        .takeaways-box { border: 8px solid #311B5E; background: white; padding-top: 12px; padding-left: 30px; padding-right: 30px; padding-bottom: 12px; }
+        .takeaways-title { font-weight: 700; font-size: 24px; margin-bottom: 14px; text-transform: uppercase; }
+        .takeaway-item { display: flex; align-items: flex-start; margin-bottom: 10px; }
+        .pill-bullet { width: 30px; height: 15px; background: #D4FF1E; border: 2px solid #311B5E; border-radius: 10px; margin-right: 15px; margin-top: 6px; flex-shrink: 0; }
+        .takeaway-text { font-size: 16px; font-weight: 500; line-height: 1.6; }
+        .cta-section { display: flex; flex-direction: column; gap: 12px; }
+        .cta-pill { background: #311B5E; color: #EAF4F4; border: 4px solid #D4FF1E; border-radius: 50px; padding-top: 10px; padding-bottom: 10px; padding-left: 25px; padding-right: 25px; display: flex; flex-direction: column; }
+        .cta-label { font-size: 10px; text-transform: uppercase; font-weight: 700; color: #D4FF1E; letter-spacing: 1px; }
+        .cta-value { font-size: 16px; font-weight: 600; }
+        .vision-footer { position: relative; z-index: 10; padding-top: 40px; padding-left: 80px; padding-right: 80px; }
+        .vision-box { background: #D4FF1E; border: 8px solid #311B5E; padding-top: 12px; padding-left: 30px; padding-right: 30px; padding-bottom: 12px; text-align: center; }
+        .vision-text { font-weight: 700; font-size: 24px; font-style: italic; line-height: 1.4; }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-bg c1"></div>
+        <div class="circle-bg c2"></div>
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">Gen AI Academy APAC</div>
+        </div>
+        <div class="main-content">
+            <h1 class="title">Thank You & Call to Action</h1>
+            <div class="takeaways-box">
+                <h2 class="takeaways-title">Key Takeaways</h2>
+                <div class="takeaway-item">
+                    <div class="pill-bullet"></div>
+                    <div class="takeaway-text"><strong>The Problem:</strong> Cities generate massive data but lack tools to turn it into actionable intelligence.</div>
+                </div>
+                <div class="takeaway-item">
+                    <div class="pill-bullet"></div>
+                    <div class="takeaway-text"><strong>The Solution:</strong> An AI-powered platform that speaks the language of decision-makers.</div>
+                </div>
+                <div class="takeaway-item">
+                    <div class="pill-bullet"></div>
+                    <div class="takeaway-text"><strong>Innovation:</strong> Combining conversational analytics, predictive forecasting, and role-based access.</div>
+                </div>
+                <div class="takeaway-item">
+                    <div class="pill-bullet"></div>
+                    <div class="takeaway-text"><strong>Technology:</strong> Built on Google Cloud (Vertex AI, Gemini, Cloud Run) for global scalability.</div>
+                </div>
+            </div>
+            <div class="cta-section">
+                <div class="cta-pill">
+                    <span class="cta-label">Live Demo</span>
+                    <span class="cta-value">civicpulse-ai.manus.space</span>
+                </div>
+                <div class="cta-pill">
+                    <span class="cta-label">GitHub Repository</span>
+                    <span class="cta-value">github.com/civicpulse-ai/platform</span>
+                </div>
+                <div class="cta-pill">
+                    <span class="cta-label">Contact Team</span>
+                    <span class="cta-value">hello@civicpulse.ai</span>
+                </div>
+            </div>
+        </div>
+        <div class="vision-footer">
+            <div class="vision-box">
+                <p class="vision-text">"Empowering every city stakeholder to make better decisions through AI-powered intelligence"</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

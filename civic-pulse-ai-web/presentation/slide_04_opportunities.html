@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunities & Differentiation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #EAF4F4;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif;
+            color: #311B5E;
+        }
+        
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            z-index: 10;
+        }
+        
+        .logo-google {
+            font-size: 14px;
+            font-weight: 700;
+        }
+        
+        .logo-google span {
+            color: #D4FF1E;
+        }
+        
+        .badge {
+            background: #D4FF1E;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #311B5E;
+        }
+        
+        /* Content */
+        .content {
+            flex: 1;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            z-index: 10;
+        }
+        
+        .title {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: -2%;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .comp-box {
+            border: 8px solid #311B5E;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.5);
+        }
+        
+        .comp-box.highlight {
+            border-color: #D4FF1E;
+            background: rgba(212, 255, 30, 0.05);
+        }
+        
+        .comp-header {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+        }
+        
+        .comp-list {
+            list-style: none;
+        }
+        
+        .comp-list li {
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 160%;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .comp-list li::before {
+            content: "•";
+            margin-right: 10px;
+            color: #D4FF1E;
+            font-weight: 900;
+        }
+        
+        .usp-container {
+            background: #311B5E;
+            color: #EAF4F4;
+            padding: 32px;
+            border: 8px solid #D4FF1E;
+            text-align: center;
+            position: relative;
+        }
+        
+        .usp-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #D4FF1E;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+        
+        .usp-text {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -1%;
+        }
+        
+        /* Decorative Elements */
+        .circle-deco {
+            position: absolute;
+            border-radius: 50%;
+            border: 8px solid #D4FF1E;
+            opacity: 0.2;
+            z-index: 1;
+        }
+        
+        .circle-1 {
+            width: 300px;
+            height: 300px;
+            top: -150px;
+            right: -50px;
+        }
+        
+        .circle-2 {
+            width: 200px;
+            height: 200px;
+            bottom: -100px;
+            left: -50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-deco circle-1"></div>
+        <div class="circle-deco circle-2"></div>
+        
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">APAC Edition</div>
+        </div>
+        
+        <div class="content">
+            <div class="title">Opportunities & Differentiation</div>
+            
+            <div class="comparison-grid">
+                <div class="comp-box">
+                    <div class="comp-header">Existing Solutions</div>
+                    <ul class="comp-list">
+                        <li>Static dashboards requiring manual interpretation</li>
+                        <li>High technical barrier for non-expert users</li>
+                        <li>Reactive approach to community issues</li>
+                        <li>Fragmented data across multiple platforms</li>
+                    </ul>
+                </div>
+                
+                <div class="comp-box highlight">
+                    <div class="comp-header">CivicPulse AI Advantage</div>
+                    <ul class="comp-list">
+                        <li>Conversational AI explains insights in plain English</li>
+                        <li>Predictive forecasting for proactive management</li>
+                        <li>Unified intelligence across 8 smart city domains</li>
+                        <li>Live anomaly detection with automated alerts</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="usp-container">
+                <div class="usp-label">Unique Selling Proposition</div>
+                <div class="usp-text">"Ask Questions in Plain English, Get Instant Insights"</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

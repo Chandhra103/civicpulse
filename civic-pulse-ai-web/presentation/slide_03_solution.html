@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution Approach & Architecture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: linear-gradient(135deg, #EAF4F4 0%, #E0ECEC 100%);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .logo-google {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+        }
+        
+        .logo-google span {
+            color: #D4FF1E;
+        }
+        
+        .badge {
+            background: #D4FF1E;
+            color: #311B5E;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #311B5E;
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding-top: 30px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .title {
+            font-size: 48px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -2%;
+            margin-bottom: 30px;
+            text-transform: capitalize;
+        }
+        
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            flex: 1;
+        }
+        
+        .architecture-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .arch-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .arch-layer {
+            background: rgba(255, 255, 255, 0.8);
+            border: 8px solid #311B5E;
+            padding: 16px;
+            text-align: center;
+        }
+        
+        .arch-layer.accent {
+            border-color: #D4FF1E;
+            background: rgba(212, 255, 30, 0.1);
+        }
+        
+        .layer-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -1%;
+            margin-bottom: 6px;
+        }
+        
+        .layer-content {
+            font-size: 12px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 140%;
+        }
+        
+        .tech-stack-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .tech-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .tech-item {
+            background: rgba(212, 255, 30, 0.15);
+            border: 8px solid #D4FF1E;
+            padding: 14px;
+            border-radius: 8px;
+        }
+        
+        .tech-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -1%;
+            margin-bottom: 4px;
+        }
+        
+        .tech-desc {
+            font-size: 12px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 140%;
+        }
+        
+        .circle-accent {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border: 6px solid #D4FF1E;
+            border-radius: 50%;
+            opacity: 0.12;
+        }
+        
+        .circle-1 {
+            bottom: 60px;
+            right: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-accent circle-1"></div>
+        
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">APAC Edition</div>
+        </div>
+        
+        <div class="content">
+            <div class="title">Solution Approach & Architecture</div>
+            
+            <div class="main-grid">
+                <div class="architecture-section">
+                    <div class="arch-label">Core Architecture Layers</div>
+                    
+                    <div class="arch-layer">
+                        <div class="layer-title">Data Ingestion</div>
+                        <div class="layer-content">External APIs (weather, air quality, transit, safety feeds)</div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <div class="layer-title">Processing</div>
+                        <div class="layer-content">Anomaly detection, aggregation, pattern identification</div>
+                    </div>
+                    
+                    <div class="arch-layer accent">
+                        <div class="layer-title">Intelligence</div>
+                        <div class="layer-content">Gemini LLM processes queries, generates insights</div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <div class="layer-title">Presentation</div>
+                        <div class="layer-content">Dashboards, analytics pages, chat interface</div>
+                    </div>
+                </div>
+                
+                <div class="tech-stack-section">
+                    <div class="tech-label">Google Cloud Tech Stack</div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-name">Vertex AI</div>
+                        <div class="tech-desc">LLM (Gemini) for conversational analytics, ML models for predictions</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-name">BigQuery</div>
+                        <div class="tech-desc">Data warehouse for historical analytics and complex queries</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-name">Cloud Run</div>
+                        <div class="tech-desc">Serverless deployment for scalable backend</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-name">Cloud Functions</div>
+                        <div class="tech-desc">Real-time data processing and anomaly detection</div>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <div class="tech-name">Cloud Storage</div>
+                        <div class="tech-desc">Secure file storage and asset management</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

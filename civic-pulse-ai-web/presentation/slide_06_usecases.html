@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use Cases & Real-World Impact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px; /* keep as required */
+            background: #EAF4F4;
+            display: flex; flex-direction: column; position: relative; overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif; color: #311B5E;
+        }
+        .header { display: flex; justify-content: space-between; align-items: center; padding-top: 40px; padding-left: 80px; padding-right: 80px; }
+        .logo-google { font-size: 14px; font-weight: 700; }
+        .logo-google span { color: #D4FF1E; }
+        .badge { background: #D4FF1E; padding: 8px 16px; border-radius: 40px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; border: 2px solid #311B5E; }
+        .content { padding-top: 40px; padding-left: 80px; padding-right: 80px; }
+        .title { font-size: 48px; font-weight: 900; letter-spacing: -2%; margin-bottom: 16px; text-transform: uppercase; }
+        .use-case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .use-case-card { background: white; border: 8px solid #311B5E; padding: 16px; min-height: 140px; display: flex; flex-direction: column; justify-content: space-between; }
+        .use-case-card.featured { grid-column: span 2; background: #311B5E; color: #EAF4F4; border-color: #D4FF1E; }
+        .domain-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+        .domain-name { font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+        .impact-badge { background: #D4FF1E; color: #311B5E; padding: 4px 12px; font-weight: 900; font-size: 24px; border: 4px solid #311B5E; }
+        .featured .impact-badge { border-color: #EAF4F4; }
+        .case-details { font-size: 14px; line-height: 160%; font-weight: 500; }
+        .case-details b { color: #311B5E; font-weight: 700; }
+        .featured .case-details b { color: #D4FF1E; }
+        .circle-decoration { position: absolute; width: 300px; height: 300px; border: 40px solid #D4FF1E; border-radius: 50%; bottom: -150px; right: -100px; opacity: 0.2; }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-decoration"></div>
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">APAC Edition</div>
+        </div>
+        <div class="content">
+            <h1 class="title">Use Cases & Impact</h1>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <div class="domain-header">
+                        <span class="domain-name">Urban Mobility</span>
+                        <span class="impact-badge">15-20%</span>
+                    </div>
+                    <div class="case-details">
+                        <b>Challenge:</b> Inefficient transit routes and congestion.<br>
+                        <b>Impact:</b> Reduction in daily commute times through AI-optimized traffic flow.
+                    </div>
+                </div>
+                <div class="use-case-card">
+                    <div class="domain-header">
+                        <span class="domain-name">Public Safety</span>
+                        <span class="impact-badge">25%</span>
+                    </div>
+                    <div class="case-details">
+                        <b>Challenge:</b> Delayed emergency response in high-density areas.<br>
+                        <b>Impact:</b> Faster response times via predictive incident mapping.
+                    </div>
+                </div>
+                <div class="use-case-card">
+                    <div class="domain-header">
+                        <span class="domain-name">Healthcare</span>
+                        <span class="impact-badge">40%</span>
+                    </div>
+                    <div class="case-details">
+                        <b>Challenge:</b> Resource strain during seasonal outbreaks.<br>
+                        <b>Impact:</b> Improvement in patient outcomes through predictive capacity planning.
+                    </div>
+                </div>
+                <div class="use-case-card">
+                    <div class="domain-header">
+                        <span class="domain-name">Environment</span>
+                        <span class="impact-badge">35%</span>
+                    </div>
+                    <div class="case-details">
+                        <b>Challenge:</b> Unmonitored pollution spikes in industrial zones.<br>
+                        <b>Impact:</b> Improvement in air quality index via real-time anomaly detection.
+                    </div>
+                </div>
+                <div class="use-case-card featured">
+                    <div class="domain-header">
+                        <span class="domain-name">Energy &amp; Smart Utilities</span>
+                        <span class="impact-badge">20%</span>
+                    </div>
+                    <div class="case-details">
+                        <b>Challenge:</b> High energy waste in public buildings and utility networks.<br>
+                        <b>Impact:</b> Reduction in total energy consumption through AI-driven resource optimization and smart demand forecasting.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

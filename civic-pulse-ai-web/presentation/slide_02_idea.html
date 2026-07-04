@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brief About the Idea</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: linear-gradient(135deg, #EAF4F4 0%, #E0ECEC 100%);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .logo-google {
+            font-size: 14px;
+            font-weight: 700;
+            color: #311B5E;
+        }
+        
+        .logo-google span {
+            color: #D4FF1E;
+        }
+        
+        .badge {
+            background: #D4FF1E;
+            color: #311B5E;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #311B5E;
+        }
+        
+        /* Main content */
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding-top: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .title {
+            font-size: 48px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -2%;
+            margin-bottom: 40px;
+            text-transform: capitalize;
+        }
+        
+        .sections-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            flex: 1;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.7);
+            border: 8px solid #311B5E;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section.accent {
+            border-color: #D4FF1E;
+            background: rgba(212, 255, 30, 0.08);
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -1%;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+        }
+        
+        .section-content {
+            font-size: 16px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 160%;
+        }
+        
+        .impact-section {
+            grid-column: 1 / -1;
+            background: rgba(212, 255, 30, 0.12);
+            border: 8px solid #D4FF1E;
+            padding: 28px;
+        }
+        
+        .impact-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #311B5E;
+            letter-spacing: -1%;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+        }
+        
+        .impact-content {
+            font-size: 16px;
+            font-weight: 500;
+            color: #311B5E;
+            line-height: 160%;
+        }
+        
+        /* Geometric elements */
+        .circle-accent {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 6px solid #D4FF1E;
+            border-radius: 50%;
+            opacity: 0.15;
+        }
+        
+        .circle-1 {
+            top: 100px;
+            right: 60px;
+        }
+        
+        .circle-2 {
+            bottom: 80px;
+            left: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="circle-accent circle-1"></div>
+        <div class="circle-accent circle-2"></div>
+        
+        <div class="header">
+            <div class="logo-google">Google <span>Cloud</span></div>
+            <div class="badge">APAC Edition</div>
+        </div>
+        
+        <div class="content">
+            <div class="title">Brief About the Idea</div>
+            
+            <div class="sections-grid">
+                <div class="section">
+                    <div class="section-title">The Challenge</div>
+                    <div class="section-content">Modern cities generate massive volumes of data from transportation systems, public safety networks, healthcare facilities, environmental sensors, utility grids, waste management systems, and citizen feedback platforms. However, transforming this raw data into actionable insights remains a critical challenge.</div>
+                </div>
+                
+                <div class="section accent">
+                    <div class="section-title">The Vision</div>
+                    <div class="section-content">CivicPulse AI is an intelligent decision intelligence platform that combines real-time analytics, conversational AI, and predictive forecasting to empower city stakeholders, organizations, and citizens to make data-driven decisions that improve community well-being.</div>
+                </div>
+                
+                <div class="impact-section">
+                    <div class="impact-title">The Impact</div>
+                    <div class="impact-content">By democratizing access to community insights through natural language interfaces and AI-powered recommendations, CivicPulse AI enables faster decision-making, better resource allocation, and proactive problem-solving across all aspects of urban life.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
